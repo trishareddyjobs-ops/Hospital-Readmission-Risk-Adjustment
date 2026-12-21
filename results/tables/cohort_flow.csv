@@ -1,0 +1,9 @@
+step,n
+Raw claims,37930
+Claims after cleaning,37514
+Stays after joining transfers,36491
+Excluded: No 12-month lookback,8231
+Excluded: Died in hospital,688
+Excluded: Left against medical advice,277
+Excluded: Less than 30 days follow-up,1123
+Final index stays,26172

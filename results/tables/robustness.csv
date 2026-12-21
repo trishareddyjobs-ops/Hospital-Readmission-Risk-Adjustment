@@ -1,0 +1,5 @@
+method,limits,found_mean,found_min,found_max,false_alarms_mean,false_alarms_min,false_alarms_max
+Raw rate,95%,8.4,5,11,10.75,5,18
+Raw rate,99.8%,5.9,2,9,3.15,0,7
+O/E ratio,95%,9.25,5,12,3.75,0,9
+O/E ratio,99.8%,5.7,2,10,0.2,0,1

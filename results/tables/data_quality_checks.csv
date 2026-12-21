@@ -1,0 +1,7 @@
+check,failing_rows,status
+One row per index stay,0,PASS
+No stays lost between cohort and model table,0,PASS
+No missing model inputs,0,PASS
+Every patient is 65 or older,0,PASS
+No overlapping stays for the same patient,0,PASS
+Every stay has 30 days of follow-up,0,PASS

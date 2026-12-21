@@ -1,0 +1,13 @@
+hospital_id,true_label,stays,raw_rate,oe_ratio,z,flag,pe_ratio
+H036,worse,833,0.2029,1.4896,5.6648,Worse than expected (99.8%),1.4567
+H041,worse,595,0.2252,1.5179,5.3332,Worse than expected (99.8%),1.4534
+H044,worse,403,0.2382,1.3711,3.4909,Worse than expected (99.8%),1.3027
+H006,worse,173,0.2486,1.4955,2.9502,Worse than expected (95%),1.2875
+H045,worse,410,0.178,1.3015,2.4533,Worse than expected (95%),1.2434
+H023,worse,867,0.1869,1.2414,3.029,Worse than expected (95%),1.2405
+H021,better,317,0.1483,0.9257,-0.5847,As expected,0.971
+H051,better,457,0.1335,0.788,-2.0841,Better than expected (95%),0.8645
+H018,better,164,0.1037,0.6637,-1.8679,As expected,0.8524
+H016,better,201,0.0995,0.5894,-2.6638,Better than expected (95%),0.7934
+H002,better,154,0.0584,0.3747,-3.3863,Better than expected (99.8%),0.7339
+H024,better,294,0.0748,0.5126,-3.5008,Better than expected (99.8%),0.7274

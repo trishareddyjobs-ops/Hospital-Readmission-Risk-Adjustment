@@ -1,0 +1,4 @@
+model,c_statistic,brier,calibration_slope,mean_predicted,mean_observed
+Age and sex only,0.541,0.1303,0.9376,0.1546,0.1546
+"Age, sex, Charlson score",0.6081,0.1279,0.9899,0.1546,0.1546
+"Full model (17 conditions, principal diagnosis)",0.6151,0.1273,0.9435,0.1544,0.1546

@@ -1,0 +1,48 @@
+
+[1/5] Generate synthetic claims
+  patients             24,000 rows
+  inpatient_claims     37,930 rows
+  inpatient_dx         87,801 rows
+  outpatient_dx        95,276 rows
+  ground_truth             60 rows
+  done in 3.2s
+
+[2/5] Build cohort with SQL
+                                 step     n
+                           Raw claims 37930
+                Claims after cleaning 37514
+        Stays after joining transfers 36491
+       Excluded: No 12-month lookback  8231
+           Excluded: Died in hospital   688
+Excluded: Left against medical advice   277
+Excluded: Less than 30 days follow-up  1123
+                    Final index stays 26172
+  done in 1.2s
+
+[3/5] Fit models
+                                          model  c_statistic  brier  calibration_slope  mean_predicted  mean_observed
+                               Age and sex only        0.541  0.130              0.938           0.155          0.155
+                       Age, sex, Charlson score        0.608  0.128              0.990           0.155          0.155
+Full model (17 conditions, principal diagnosis)        0.615  0.127              0.944           0.154          0.155
+flag
+As expected                     46
+Better than expected (95%)       5
+Worse than expected (95%)        4
+Worse than expected (99.8%)      3
+Better than expected (99.8%)     2
+  done in 6.6s
+
+[4/5] Score against the truth
+                          method  planted_found  planted_total  false_alarms  average_total  correlation_with_truth
+            Raw rate, 95% limits              8             12            12             48                   0.578
+          Raw rate, 99.8% limits              6             12             2             48                   0.578
+           O/E ratio, 95% limits             10             12             4             48                   0.608
+         O/E ratio, 99.8% limits              5             12             0             48                   0.608
+Hierarchical model, 95% interval              8             12             2             48                   0.604
+  done in 0.0s
+
+[5/5] Draw charts and write summary
+  5 charts and SUMMARY.md written to results/
+  done in 0.8s
+
+Finished. Open results/SUMMARY.md
